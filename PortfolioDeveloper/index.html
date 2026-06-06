@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lautan Digital — Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">&lt;LD /&gt;</a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__greeting">Hello, World! 👋</p>
+      <h1 class="hero__name">
+        Lautan <span class="hero__name--accent">Digital</span>
+      </h1>
+      <p class="hero__role">
+        <span class="hero__role-prefix">I'm a </span>
+        <span class="hero__typewriter" id="typewriter"></span>
+        <span class="hero__cursor">|</span>
+      </p>
+      <p class="hero__desc">
+        Crafting clean, performant, and delightful digital experiences —
+        from pixel-perfect UIs to scalable back-end systems.
+      </p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__header" data-reveal>
+        <p class="section__tag">01 — About</p>
+        <h2 class="section__title">Who I Am</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__image-wrap" data-reveal>
+          <div class="about__avatar">
+            <div class="about__avatar-inner">LD</div>
+          </div>
+          <div class="about__badge about__badge--1">5+ Years Exp.</div>
+          <div class="about__badge about__badge--2">50+ Projects</div>
+        </div>
+        <div class="about__text" data-reveal>
+          <p>
+            I'm a <strong>Full-Stack Developer</strong> passionate about building
+            products that live at the intersection of great design and solid engineering.
+          </p>
+          <p>
+            My stack spans modern JavaScript frameworks, cloud-native back ends, and
+            everything in between. I love turning complex problems into simple, elegant
+            solutions.
+          </p>
+          <p>
+            When I'm not coding, you'll find me contributing to open-source, writing
+            about web performance, or exploring the latest in AI tooling.
+          </p>
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-num" data-count="50">0</span><span>+</span>
+              <p>Projects</p>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num" data-count="5">0</span><span>+</span>
+              <p>Years Exp.</p>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num" data-count="30">0</span><span>+</span>
+              <p>Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__header" data-reveal>
+        <p class="section__tag">02 — Skills</p>
+        <h2 class="section__title">Tech Stack</h2>
+      </div>
+      <div class="skills__grid" data-reveal>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Front-End</h3>
+          <ul>
+            <li>React / Next.js</li>
+            <li>Vue / Nuxt</li>
+            <li>TypeScript</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Back-End</h3>
+          <ul>
+            <li>Node.js / Express</li>
+            <li>Python / FastAPI</li>
+            <li>Go</li>
+            <li>REST &amp; GraphQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4.03 3-9 3S3 13.66 3 12"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Database</h3>
+          <ul>
+            <li>PostgreSQL / MySQL</li>
+            <li>MongoDB</li>
+            <li>Redis</li>
+            <li>Prisma / Drizzle</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>DevOps &amp; Cloud</h3>
+          <ul>
+            <li>Docker / Kubernetes</li>
+            <li>AWS / GCP</li>
+            <li>CI/CD (GitHub Actions)</li>
+            <li>Terraform</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__header" data-reveal>
+        <p class="section__tag">03 — Projects</p>
+        <h2 class="section__title">Featured Work</h2>
+      </div>
+      <div class="projects__grid">
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image project-card__image--1">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>Next.js</span><span>TypeScript</span><span>Prisma</span>
+            </div>
+            <h3>SaaS Dashboard</h3>
+            <p>A multi-tenant analytics platform with real-time charts, role-based access, and a custom billing system.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image project-card__image--2">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>React</span><span>Node.js</span><span>Socket.io</span>
+            </div>
+            <h3>Real-time Chat App</h3>
+            <p>End-to-end encrypted messaging with rooms, presence indicators, and file sharing capabilities.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image project-card__image--3">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>FastAPI</span><span>Python</span><span>PostgreSQL</span>
+            </div>
+            <h3>AI Content Generator</h3>
+            <p>LLM-powered content pipeline with caching, rate limiting, and a React front-end playground.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image project-card__image--4">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>Vue 3</span><span>Go</span><span>Redis</span>
+            </div>
+            <h3>E-Commerce Platform</h3>
+            <p>Full-featured storefront with inventory management, payment gateway, and order tracking.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header" data-reveal>
+        <p class="section__tag">04 — Contact</p>
+        <h2 class="section__title">Let's Build Together</h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info" data-reveal>
+          <p>Have a project in mind or just want to say hi? My inbox is always open.</p>
+          <div class="contact__links">
+            <a href="mailto:hello@lautandigital.id" class="contact__link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              hello@lautandigital.id
+            </a>
+            <a href="https://github.com/lautandigital" class="contact__link" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              github.com/lautandigital
+            </a>
+            <a href="https://linkedin.com/in/lautandigital" class="contact__link" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              linkedin.com/in/lautandigital
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm" data-reveal novalidate>
+          <div class="form__group">
+            <input type="text" id="name" name="name" placeholder="Your Name" required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form__group">
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            <label for="email">Email Address</label>
+          </div>
+          <div class="form__group">
+            <textarea id="message" name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+            <label for="message">Message</label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span>Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <p class="form__success" id="formSuccess">Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Built by <strong>Lautan Digital</strong></p>
+      <p class="footer__sub">© <span id="year"></span> <a href="https://lautandigital.id" target="_blank" rel="noopener" class="footer__credit">lautandigital.id</a> — All rights reserved</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
